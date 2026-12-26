@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1D3A,55:123B7A,100:F5C518&text=AIRLINE%20ANALYTICS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Route%20Profitability%20%7C%20Power%20BI%20Dashboard&descAlignY=62&descSize=17&descColor=ffffff" width="100%" />
+
 # ✈️ Airline Route Profitability & Revenue Optimization
 
 **Power BI dashboard analysing airline route profitability — which routes make money, which lose money, and why.**
